@@ -1,0 +1,44 @@
+{
+  "format": 1,
+  "patches": [
+    {
+      "archives": [
+        "007e093ca718ca1a"
+      ],
+      "resources": [
+        {
+          "icon": "images/eat_cluster.png",
+          "name": "telair/stratagem_sorter/icons/eat_cluster"
+        },
+        {
+          "icon": "images/eat_gas.png",
+          "name": "telair/stratagem_sorter/icons/eat_gas"
+        },
+        {
+          "icon": "images/eat_ems.png",
+          "name": "telair/stratagem_sorter/icons/eat_ems"
+        },
+        {
+          "icon": "images/shredder_silo.png",
+          "name": "telair/stratagem_sorter/icons/shredder_silo"
+        },
+        {
+          "icon": "images/belt_fed_flak_cannon.png",
+          "name": "telair/stratagem_sorter/icons/belt_fed_flak_cannon"
+        },
+        {
+          "icon": "images/apex.png",
+          "name": "telair/stratagem_sorter/icons/apex"
+        },
+        {
+          "icon": "images/nova.png",
+          "name": "telair/stratagem_sorter/icons/nova"
+        },
+        {
+          "icon": "images/sanitiser.png",
+          "name": "telair/stratagem_sorter/icons/sanitiser"
+        }
+      ]
+    }
+  ]
+}

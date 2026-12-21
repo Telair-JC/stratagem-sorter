@@ -1,0 +1,15 @@
+{
+  "format": 1,
+  "id": "local.stratagem-sorter",
+  "name": "Stratagem Sorter",
+  "version": "0.9.0",
+  "icon": "icon.png",
+  "description": "Regroups and recolors the stratagem menu so related stratagems sit together and each group has its own color.\n\n• Groups such as Orbital, Air, Sentries, Emplacements, Companions, Backpacks, Expendables, Melee, the vehicles and exosuits, and the Energy, Ballistic, Explosive and Chemical weapons.\n• Stratagems added by other mods are filed into those groups automatically; anything that does not fit goes into a Modded Stratagems group.\n• The same colors appear where you buy stratagems on the ship.",
+  "url": "https://github.com/Telair-JC/stratagem-sorter",
+  "gameplay": true,
+  "coop": "shared",
+  "code": {
+    "dll": "sorter.dll",
+    "sdk": 8
+  }
+}
