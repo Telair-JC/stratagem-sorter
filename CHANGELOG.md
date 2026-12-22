@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.9.1 (beta)
+
+- No changes, revision changed to keep parity with modpack
+
 ## 0.9.0 (beta)
 
 Initial release. Stratagem Sorter is the stratagem-menu mod of the Helldivers Hotfixer Modpack: it regroups and recolors the stratagem menu so related stratagems sit together and each group has its own color.
