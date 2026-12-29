@@ -1,4 +1,4 @@
-Stratagem Sorter 0.9.5 beta (HellForge shared gameplay mod)
+Stratagem Sorter 0.9.6 beta (HellForge shared gameplay mod)
 Part of the Helldivers Hotfixer Modpack (https://github.com/Telair-JC/helldivers-hotfixer). Optional, but recommended in both experiences.
 In: Complete Experience and Vanilla+ Experience.
 
@@ -11,7 +11,7 @@ WHAT IT DOES
   - The same colors appear where you buy stratagems on the ship.
 
 INSTALL
-  1. Put stratagem-sorter-0.9.5.zip in <HellForge>\mods (keep it as the zip).
+  1. Put stratagem-sorter-0.9.6.zip in <HellForge>\mods (keep it as the zip).
   2. Switch it on on the Mods page.
   3. Play. Changes apply to the next session.
 
