@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.9.8 (beta)
+
+- The menu grouping now goes in earlier while the game starts. With Beelzebub's Stratagem Pack on, it used to go in late enough that HD2 Transmog switched off its custom armor menu
+- Groups, colors, icons and names are unchanged
+
 ## 0.9.7 (beta)
 
 - No changes, revision changed to keep parity with modpack
